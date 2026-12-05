@@ -1,0 +1,101 @@
+order_ref,date,city,item,line_total_eur_incl_vat,units,Error_Reason,cleaned_value,closest_match,issue
+EU-200289,2026-04-01,Berlin,CORNER BRACKET 3IN,21.77,7,Duplicate rows,,,
+EU-200289,2026-04-01,Berlin,CORNER BRACKET 3IN,21.77,7,Duplicate rows,,,
+EU-200438,2026-05-10,Berlin,DRAWER SLIDE 18IN,96.66,6,Duplicate rows,,,
+EU-200438,2026-05-10,Berlin,DRAWER SLIDE 18IN,96.66,6,Duplicate rows,,,
+EU-200471,2026-05-19,Lyon,DRAWER SLIDE 22IN,330.75,15,Duplicate rows,,,
+EU-200471,2026-05-19,Lyon,DRAWER SLIDE 22IN,330.75,15,Duplicate rows,,,
+EU-200555,2026-06-12,Berlin,LOCKING CAM LATCH,49.32,12,Duplicate rows,,,
+EU-200555,2026-06-12,Berlin,LOCKING CAM LATCH,49.32,12,Duplicate rows,,,
+EU-200090,30.01.2026,Berlin,ADJUSTABLE SHELF PIN SET,206.19,29,Unparsable date,,,
+EU-200336,12.04.2026,Lyon,SOFT-CLOSE HINGE,54.68,4,Unparsable date,,,
+EU-200743,31.07.2026,Rotterdam,LOCKING CAM LATCH,53.43,13,Unparsable date,,,
+EU-200017,2025-01-05,Lyon,ADJUSTABLE SHELF PIN SET,85.32,12,date not in 2026,,,
+EU-200205,2027-03-08,Milan,DRAWER SLIDE 18IN,273.87,17,date not in 2026,,,
+EU-200429,,Dallas,,,,Invalid city,,,
+EU-200548,,Denver,,,,Invalid city,,,
+EU-200088,,,,-15.55,-5,Zero or negative Qty/Price,,,
+EU-200161,,,,-28.77,-7,Zero or negative Qty/Price,,,
+EU-200182,,,,-25.32,-3,Zero or negative Qty/Price,,,
+EU-200316,,,,-8.22,-2,Zero or negative Qty/Price,,,
+EU-200401,,,,-27.2,-5,Zero or negative Qty/Price,,,
+EU-200502,,,,-86.1,-6,Zero or negative Qty/Price,,,
+EU-200776,,,,-25.32,-3,Zero or negative Qty/Price,,,
+EU-200829,,,,-4.11,-1,Zero or negative Qty/Price,,,
+EU-200877,,,,-5.11,-1,Zero or negative Qty/Price,,,
+EU-200915,,,,-45.72,-4,Zero or negative Qty/Price,,,
+EU-200068,2026-01-17,Lyon,SOFT-CLOSE HINGE PRO,54.45,5,Product name possible typo,soft-close hinge pro,soft-close hinge,
+EU-200166,2026-02-21,Rotterdam,CABINET PULL   MATTE BLACK,59.84,11,Product name possible typo,cabinet pull   matte black,cabinet pull - matte black,
+EU-200202,2026-03-07,Rotterdam,CORNER BRACKET 3 IN,68.42,22,Product name possible typo,corner bracket 3 in,corner bracket 3in,
+EU-200249,2026-03-21,Milan,DRAWER SLIDE 18 IN,96.66,6,Product name possible typo,drawer slide 18 in,drawer slide 18in,
+EU-200272,2026-03-29,Milan,DRAWER SLIDE 18 IN,48.33,3,Product name possible typo,drawer slide 18 in,drawer slide 18in,
+EU-200277,2026-03-30,Milan,SOFT CLOSE HINGE,136.70,10,Product name possible typo,soft close hinge,soft-close hinge,
+EU-200293,2026-04-03,Lyon,CABINE HINGE SET,21.78,2,Product name possible typo,cabine hinge set,cabinet hinge set,
+EU-200329,2026-04-09,Lyon,CABINET PULL   MATTE BLACK,21.76,4,Product name possible typo,cabinet pull   matte black,cabinet pull - matte black,
+EU-200343,2026-04-14,Berlin,DRWER SLIDE 18IN,241.65,15,Product name possible typo,drwer slide 18in,drawer slide 18in,
+EU-200392,2026-04-24,Berlin,DRAWER SLIDE 22 IN,336.00,16,Product name possible typo,drawer slide 22 in,drawer slide 22in,
+EU-200479,2026-05-21,Berlin,DRAWER SLIDE 22 IN,88.20,4,Product name possible typo,drawer slide 22 in,drawer slide 22in,
+EU-200532,2026-06-07,Milan,CABINET PULL   BRUSHED NICKEL,51.10,10,Product name possible typo,cabinet pull   brushed nickel,cabinet pull - brushed nickel,
+EU-200655,2026-07-07,Lyon,DRAWER SLIDE 22 IN,220.50,10,Product name possible typo,drawer slide 22 in,drawer slide 22in,
+EU-200680,2026-07-15,Berlin,CABINET ULL - BRUSHED NICKEL,15.33,3,Product name possible typo,cabinet ull - brushed nickel,cabinet pull - brushed nickel,
+EU-200699,2026-07-19,Rotterdam,SOFT CLOSE HINGE,861.00,60,Product name possible typo,soft close hinge,soft-close hinge,
+EU-200759,2026-08-01,Berlin,CORNER BRACKET 3 IN,12.44,4,Product name possible typo,corner bracket 3 in,corner bracket 3in,
+EU-200886,2026-09-06,Berlin,DRAWER SLDE 22IN,154.35,7,Product name possible typo,drawer slde 22in,drawer slide 22in,
+EU-200893,2026-09-10,Rotterdam,DRAWER SLIDE 22 IN,66.15,3,Product name possible typo,drawer slide 22 in,drawer slide 22in,
+EU-200900,2026-09-11,Milan,CABINET PULL   BRUSHED NICKEL,15.33,3,Product name possible typo,cabinet pull   brushed nickel,cabinet pull - brushed nickel,
+EU-200058,2026-01-14,BERLIN,CABINET HINGE SET,348.48,32,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200072,2026-01-20,Rotterdam,DRAWER SLIDE 18IN,338.31,21,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200105,2026-02-01,Berlin,CABINET HINGE SET,490.05,45,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200109,2026-02-01,Berlin,DRAWER SLIDE 22IN,651.00,31,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200136,2026-02-08,Lyon,SOFT-CLOSE HINGE,314.41,23,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200144,2026-02-13,Milan,CABINET HINGE SET,348.48,32,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200150,2026-02-15,Rotterdam,DRAWER SLIDE 22IN,399.00,19,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200162,2026-02-21,Lyon,DRAWER SLIDE 22IN,588.00,28,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200196,2026-03-05,Lyon,SOFT-CLOSE HINGE,410.10,30,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200213,2026-03-10,Berlin,DRAWER SLIDE 22IN,314.16,17,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200223,2026-03-11,Berlin,DRAWER SLIDE 22IN,1071.84,58,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200235,2026-03-16,Milan,DRAWER SLIDE 18IN,306.09,19,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200269,2026-03-28,Milan,CABINET PULL - BRUSHED NICKEL,327.04,64,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200309,2026-04-05,Milan,CABINET PULL - BRUSHED NICKEL,311.71,61,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200315,2026-04-07,Berlin,CABINET HINGE SET,402.93,37,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200325,2026-04-08,Lyon,DRAWER SLIDE 22IN,378.00,18,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200328,2026-04-09,Rotterdam,CABINET HINGE SET,435.60,40,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200358,2026-04-16,Milan,ADJUSTABLE SHELF PIN SET,483.48,68,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200379,2026-04-22,Milan,CABINET PULL - MATTE BLACK,293.76,54,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200392,2026-04-24,Berlin,DRAWER SLIDE 22 IN,336.00,16,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200405,2026-04-30,Rotterdam,CABINET PULL - MATTE BLACK,337.28,62,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200427,2026-05-06,Milan,DRAWER SLIDE 22IN,1036.35,47,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200446,2026-05-13,Milan,ADJUSTABLE SHELF PIN SET,405.27,57,line_total_eur_incl_vat outlier,,,Unusually high
+US-100530,2026-05-14,Berlin,SOFT-CLOSE HINGE,861.00,60,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200461,2026-05-16,Rotterdam,DRAWER SLIDE 22IN,948.15,43,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200471,2026-05-19,Lyon,DRAWER SLIDE 22IN,330.75,15,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200471,2026-05-19,Lyon,DRAWER SLIDE 22IN,330.75,15,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200494,2026-05-26,Milan,DRAWER SLIDE 22IN,418.95,19,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200505,2026-05-30,Lyon,DRAWER SLIDE 22IN,352.80,16,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200519,2026-06-03,Berlin,CABINET PULL - MATTE BLACK,359.04,66,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200521,2026-06-03,Berlin,SHELF BRACKET HEAVY DUTY,303.84,36,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200571,2026-06-16,Berlin,ADJUSTABLE SHELF PIN SET,1592.64,224,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200577,2026-06-17,Berlin,LOCKING CAM LATCH,719.25,175,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200581,2026-06-19,Lyon,CABINET HINGE SET,354.33,31,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200632,2026-07-01,Berlin,DRAWER SLIDE 22IN,374.85,17,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200648,2026-07-06,Lyon,SHELF BRACKET HEAVY DUTY,506.40,60,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200662,2026-07-11,Milan,DRAWER SLIDE 18IN,370.53,23,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200675,2026-07-14,Lyon,CABINET PULL - BRUSHED NICKEL,459.90,9,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200699,2026-07-19,Rotterdam,SOFT CLOSE HINGE,861.00,60,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200703,2026-07-22,Berlin,ADJUSTABLE SHELF PIN SET,298.62,42,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200707,2026-07-22,Berlin,DRAWER SLIDE 22IN,12127.50,55,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200728,2026-07-26,Milan,CABINET HINGE SET,594.36,52,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200749,2026-07-31,Milan,ADJUSTABLE SHELF PIN SET,319.95,45,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200753,2026-07-31,Milan,ADJUSTABLE SHELF PIN SET,348.39,49,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200780,2026-08-05,Rotterdam,DRAWER SLIDE 22IN,308.70,14,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200788,2026-08-07,Berlin,DRAWER SLIDE 18IN,451.08,28,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200824,2026-08-18,Berlin,CABINET PULL - MATTE BLACK,707.20,13,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200826,2026-08-18,Milan,DRAWER SLIDE 18IN,628.29,39,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200832,2026-08-22,Berlin,SOFT-CLOSE HINGE,459.20,32,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200839,2026-08-23,Lyon,DRAWER SLIDE 22IN,308.70,14,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200854,2026-08-29,Milan,DRAWER SLIDE 22IN,1389.15,63,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200863,2026-08-31,berlin,DRAWER SLIDE 22IN,1323.00,60,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200875,2026-09-02,Lyon,CABINET HINGE SET,377.19,33,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200892,2026-09-09,Lyon,LOCKING CAM LATCH,797.34,194,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200921,2026-09-15,Milan,DRAWER SLIDE 22IN,308.70,14,line_total_eur_incl_vat outlier,,,Unusually high
+EU-200937,2026-09-19,Rotterdam,DRAWER SLIDE 18IN,708.84,44,line_total_eur_incl_vat outlier,,,Unusually high
